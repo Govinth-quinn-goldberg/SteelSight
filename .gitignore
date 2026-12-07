@@ -1,0 +1,14 @@
+# Trained model
+backend/SteelSight.keras
+
+# Test images
+backend/images.jpeg
+backend/stripping.webp
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment
+venv/
+.env
